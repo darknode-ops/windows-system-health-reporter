@@ -70,7 +70,7 @@ windows-system-health-reporter/
 Clone the repository:
 
 ```powershell
-git clone https://github.com/YOUR-GITHUB-USERNAME/windows-system-health-reporter.git
+git clone https://github.com/darknode-ops/windows-system-health-reporter.git
 ```
 
 Alternatively, download the repository as a ZIP from GitHub and extract it.
@@ -377,7 +377,6 @@ Developed as a practical Windows administration and PowerShell automation projec
 
 **GitHub:** [darknode-ops]([https://github.com/darknode-ops])
 
-If you find this project useful, consider giving the repository a ⭐ on GitHub.
 
 ---
 
